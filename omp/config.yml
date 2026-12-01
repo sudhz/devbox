@@ -2,7 +2,7 @@ symbolPreset: nerd
 personality: friendly
 modelRoles:
   default: anthropic/claude-opus-5-5:auto
-  smol: commandcode/z-ai/glm-5.3-flash:max
+  smol: commandcode/meta/muse-ember:max
   slow: openai-codex/gpt-6.2-astra:max
   vision: openai-codex/gpt-6.2-sol:xhigh
   plan: anthropic/claude-opus-5-5:xhigh
