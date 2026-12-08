@@ -18,6 +18,6 @@ in
 
   home.activation.installLatestOmpIntercom = lib.hm.dag.entryAfter [ "installLatestOmp" ] ''
     PATH="${pkgs.bun}/bin:$PATH" "$HOME/.local/bin/omp" install github:Stark-X/omp-intercom \
-      || echo "warning: omp-intercom install failed; continuing" >&2
+      || echo "Warning: could not install omp-intercom." >&2
   '';
 }

@@ -19,7 +19,7 @@ pkgs.writeShellApplication {
       '.assets[] | select(.name == $asset) | .digest // empty | ltrimstr("sha256:")' <<<"$release")"
 
     if [ -z "$url" ] || [ -z "$sha" ]; then
-      echo "Could not find $asset in the latest $repo release." >&2
+      echo "Could not find $asset or its checksum in release $tag of $repo." >&2
       exit 1
     fi
 

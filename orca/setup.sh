@@ -48,7 +48,7 @@ tag="$(jq -r '.tag_name' <<<"$release")"
 sha="$(jq -r '.assets[] | select(.name == "orca-linux.AppImage") | .digest // empty | ltrimstr("sha256:")' <<<"$release")"
 
 if [ -z "$sha" ]; then
-  echo "Could not find the Orca AppImage in release $tag." >&2
+  echo "Could not find a checksum for the Orca AppImage in release $tag." >&2
   exit 1
 fi
 

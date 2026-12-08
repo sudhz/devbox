@@ -10,11 +10,6 @@ if [ "$(id -u)" -ne 0 ]; then
   exit 1
 fi
 
-echo "==> Checking Ubuntu"
-if ! grep -q 'Ubuntu 24.04' /etc/os-release; then
-  echo "Warning: this setup was built for Ubuntu 24.04."
-fi
-
 echo "==> Installing bootstrap dependencies"
 apt update
 apt install -y \
@@ -69,23 +64,6 @@ if ! id "$DEV_USER" >/dev/null 2>&1; then
 fi
 
 usermod -aG sudo "$DEV_USER"
-
-echo "==> Installing GitHub SSH keys"
-install \
-  -d \
-  -m 700 \
-  -o "$DEV_USER" \
-  -g "$DEV_USER" \
-  "/home/$DEV_USER/.ssh"
-
-curl -fsSL "https://github.com/$DEV_USER.keys" \
-  > "/home/$DEV_USER/.ssh/authorized_keys"
-
-chown \
-  "$DEV_USER:$DEV_USER" \
-  "/home/$DEV_USER/.ssh/authorized_keys"
-
-chmod 600 "/home/$DEV_USER/.ssh/authorized_keys"
 
 echo "==> Allowing only SSH through the firewall"
 ufw allow OpenSSH
