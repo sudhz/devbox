@@ -3,6 +3,7 @@
 {
   imports = [
     ./omp
+    ./diffle
   ];
 
   home.username = "sudhz";

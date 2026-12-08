@@ -2,7 +2,7 @@
 
 My reproducible VPS development environment.
 
-Built for a fresh Ubuntu 24.04 x86_64 VPS. The setup uses Nix + Home Manager and includes my usual CLI tools (including FFmpeg), OMP, an Orca server reachable through a Cloudflare Tunnel, and their tracked configuration.
+Built for a fresh Ubuntu 24.04 x86_64 VPS. The setup uses Nix + Home Manager and includes my usual CLI tools (including FFmpeg), OMP, diffle with language servers for my projects, an Orca server reachable through a Cloudflare Tunnel, and their tracked configuration.
 
 ## Fresh VPS setup
 
