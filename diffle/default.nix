@@ -23,4 +23,11 @@
     ' \
       || echo "Warning: could not install Diffle." >&2
   '';
+
+  home.activation.installDiffleSkill = lib.hm.dag.entryAfter [ "installLatestDiffle" ] ''
+    skill="$HOME/.omp/agent/skills/diffle/SKILL.md"
+    run mkdir -p "$(dirname "$skill")"
+    run ${pkgs.bash}/bin/bash -e -c '"$HOME/.local/bin/diffle" skill > "$1.new" && mv -f "$1.new" "$1"' _ "$skill" \
+      || echo "Warning: could not install the Diffle skill." >&2
+  '';
 }
