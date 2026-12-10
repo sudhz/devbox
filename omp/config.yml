@@ -33,26 +33,6 @@ retry:
       - commandcode/google/gemini-3.8-flash:high
       - anthropic/claude-sonnet-5-5:xhigh
       - commandcode/deepseek/deepseek-v4.1-flash:high
-    web:
-      - web/zai
-      - web/exa
-      - web/tinyfish
-      - web/jina
-      - web/kagi
-      - web/tavily
-      - web/firecrawl
-      - web/brave
-      - web/kimi
-      - web/parallel
-      - web/synthetic
-      - web/searxng
-      - web/startpage
-      - web/duckduckgo
-      - web/ecosia
-      - web/google
-      - web/mojeek
-      - web/public
-      - web/ollama
 tools:
   approvalMode: yolo
 generate_image:
