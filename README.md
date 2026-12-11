@@ -2,7 +2,7 @@
 
 My reproducible VPS development environment.
 
-Built for a fresh Ubuntu 24.04 x86_64 VPS. The setup uses Nix + Home Manager and includes my usual CLI tools (including FFmpeg), OMP, diffle with language servers for my projects, an Orca server reachable through a Cloudflare Tunnel, and their tracked configuration.
+Built for a fresh Ubuntu 24.04 x86_64 VPS. The setup uses Nix + Home Manager and includes my usual CLI tools (including FFmpeg), OMP, diffle with language servers for my projects, the Antigravity CLI, an Orca server reachable through a Cloudflare Tunnel, and their tracked configuration.
 
 ## Fresh VPS setup
 
@@ -53,6 +53,8 @@ OMP credentials and runtime state are intentionally not stored in this repo.
 If GitHub access is needed from OMP, set the GitHub token in the environment as usual.
 
 After that, use OMP from Orca terminals.
+
+Run `agy` once to sign in to the Antigravity CLI.
 
 ## Orca
 

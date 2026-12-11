@@ -4,6 +4,7 @@
   imports = [
     ./omp
     ./diffle
+    ./antigravity
   ];
 
   home.username = "sudhz";
